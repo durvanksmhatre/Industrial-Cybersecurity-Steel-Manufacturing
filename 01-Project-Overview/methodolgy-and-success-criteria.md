@@ -608,9 +608,9 @@ The final project will demonstrate not only what was designed, but also what was
 
 ## 13. Document Review and Change History
 
-| Version | Date | Description | Author |
-|---|---|---|---|
-| 1.0 | 06 December 2026 | Initial document creation. | Durvank Shashank Mhatre |
+| Version | Description | Author |
+|---|---|---|
+| 1.0 | Initial document creation. | Durvank Shashank Mhatre |
 
 ---
 
