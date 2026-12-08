@@ -111,7 +111,7 @@ The following documents provide further detail about the architecture and its se
 
 | Document | Description |
 |---|---|
-| [Architecture Principles](architecture-principles.md) | Defines the architecture's design principles and security requirements. |
+| [Architecture Design Principles](architecture-design-principles.md) | Defines the architecture's design principles and security requirements. |
 | [Purdue Model and Network Zones](purdue-model-and-network-zones.md) | Explains the Purdue-inspired levels, logical network zones and security boundaries. |
 | [High-Level IT/OT Architecture](high-level-it-ot-architecture.md) | Presents the overall conceptual IT/OT architecture. |
 | [Network Communication Flows](network-communication-flows.md) | Documents expected communication pathways, flow purposes and security restrictions. |
