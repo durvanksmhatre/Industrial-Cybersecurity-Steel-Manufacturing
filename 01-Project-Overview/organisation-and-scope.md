@@ -327,9 +327,9 @@ The project will distinguish between proposed designs, implemented configuration
 
 ## 14. Document Review and Change History
 
-| Version | Date | Description | Author |
-|---|---|---|---|
-| 1.0 | 06 December 2026 | Initial document creation. | Durvank Shashank Mhatre |
+| Version | Description | Author |
+|---|---|---|
+| 1.0 | Initial document creation. | Durvank Shashank Mhatre |
 
 ---
 
