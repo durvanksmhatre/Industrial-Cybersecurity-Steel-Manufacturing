@@ -69,7 +69,7 @@ The project repository is organised into the following sections:
 | Deliverable | Description |
 |---|---|
 | README.md | Architecture section overview |
-| architecture-principles.md | Industrial network security principles |
+| architecture-design-principles.md | Industrial network architecture design principles |
 | high-level-it-ot-architecture.md | Conceptual IT/OT architecture |
 | industrial-it-ot-network-architecture.drawio | Editable architecture diagram |
 | industrial-it-ot-network-architecture.png | Architecture diagram preview |
@@ -204,6 +204,8 @@ The project repository is organised into the following sections:
 | final-conclusion-and-future-improvements.md | Project conclusion and future improvements |
 | project-references-and-resources.md | Standards, frameworks and technical references |
 | project-deliverables-and-evidence-index.md | Central project deliverables index |
+| project-review-and-quality-assurance.md | Project review and quality assurance framework |
+| project-completion-and-approval.md | Project completion and author review record |
 
 ## 5. Evidence Organisation Structure
 
