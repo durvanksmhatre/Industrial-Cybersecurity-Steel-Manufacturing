@@ -1,0 +1,572 @@
+<mxfile host="app.diagrams.net" modified="2026-12-07T14:20:00.000Z" agent="Claude (generated)" version="24.7.0" type="device">
+  <diagram id="steelworks-it-ot-network-architecture" name="Industrial IT-OT Network Architecture">
+    <mxGraphModel dx="1654" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" value="Frame and Header" parent="0"/>
+        <mxCell id="ly-zones" value="Network Zones (Purdue levels)" parent="0"/>
+        <mxCell id="ly-bound" value="Security Boundaries" parent="0"/>
+        <mxCell id="ly-comp" value="Components" parent="0"/>
+        <mxCell id="ly-proc" value="Manufacturing Process" parent="0"/>
+        <mxCell id="ly-path" value="Communication Pathways" parent="0"/>
+        <mxCell id="ly-label" value="Pathway Labels" parent="0"/>
+        <mxCell id="ly-legend" value="Legend, Principles and Notes" parent="0"/>
+        <mxCell id="hdr-bg" value="" style="rounded=0;html=1;fillColor=#0B1F3A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1654" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr-title" value="&lt;span style=&quot;font-size:27px;color:#FFFFFF&quot;&gt;&lt;b&gt;Industrial IT/OT Network Architecture&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="24" y="6" width="960" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr-subtitle" value="&lt;span style=&quot;font-size:12px;color:#FFCC80&quot;&gt;&lt;b&gt;Industrial Cybersecurity for Steel Manufacturing&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:12px;color:#CFD8DC&quot;&gt;  ·  IT/OT Security Operations, Threat Detection &amp;amp; Governance, Risk and Compliance&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="24" y="44" width="990" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr-info-1" value="&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Organisation: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;SteelWorks Manufacturing Ltd.&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Document Owner: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;Durvank Shashank Mhatre&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Architecture Reference: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;Purdue Model-inspired&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="10" width="300" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr-info-2" value="&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Classification: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;Educational / Portfolio Project&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Status: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;Conceptual Architecture&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFCC80&quot;&gt;&lt;b&gt;Portfolio Step: &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;7 — Network Architecture&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="10" width="300" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L5" value="" style="rounded=0;html=1;fillColor=#ECEFF1;strokeColor=#90A4AE;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="88" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L5" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 5&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;EXTERNAL ENTERPRISE&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;CONNECTIVITY&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Untrusted / external&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#455A64;strokeColor=#455A64;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="88" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L4" value="" style="rounded=0;html=1;fillColor=#E8F1FB;strokeColor=#64A0E0;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="216" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L4" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 4&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;CORPORATE / SITE&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;BUSINESS IT&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Enterprise IT zone&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1565C0;strokeColor=#1565C0;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="216" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L35" value="" style="rounded=0;html=1;fillColor=#FFF4E0;strokeColor=#E08A1E;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="344" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L35" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 3.5&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;INDUSTRIAL DMZ&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Controlled IT / OT exchange&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#B85C00;strokeColor=#B85C00;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="344" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L3" value="" style="rounded=0;html=1;fillColor=#E8F5E9;strokeColor=#66BB6A;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="514" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L3" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 3&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;OT OPERATIONS&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Site operations &amp;amp; management&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="514" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L2" value="" style="rounded=0;html=1;fillColor=#F3E5F5;strokeColor=#AB47BC;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="642" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L2" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 2&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;SUPERVISORY CONTROL&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;SCADA, HMI &amp;amp; operators&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#6A1B9A;strokeColor=#6A1B9A;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="642" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L1" value="" style="rounded=0;html=1;fillColor=#F9ECEC;strokeColor=#C98686;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="770" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L1" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 1&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;BASIC CONTROL&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Controllers &amp;amp; control logic&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#9C4A4A;strokeColor=#9C4A4A;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="770" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-L0" value="" style="rounded=0;html=1;fillColor=#F0F0F0;strokeColor=#9E9E9E;strokeWidth=1.5;" vertex="1" parent="ly-zones">
+          <mxGeometry x="198" y="888" width="1132" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag-L0" value="&lt;span style=&quot;font-size:13px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEVEL 0&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;PHYSICAL PROCESS&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#FFFFFF&quot;&gt;Sensors, actuators, equipment&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#616161;strokeColor=#616161;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-zones">
+          <mxGeometry x="20" y="888" width="178" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L5-remote" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Remote Users&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Employees &amp;amp; approved vendors&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(named, authorised users)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#607D8B;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="99" width="260" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L5-svc" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Approved External Services&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Cloud services, partners and&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;vendor support portals&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#607D8B;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="540" y="99" width="340" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L5-extconn" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;External Connectivity&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Internet / WAN edge, ISP and&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;partner links (no direct OT path)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#607D8B;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1000" y="99" width="316" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L4-ad" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Active Directory /&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Identity Services&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Directory &amp;amp; authentication&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1565C0;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="262" y="227" width="198" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L4-iam" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Identity &amp;amp; Access&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Management&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;MFA · privileged access (PAM)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1565C0;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="476" y="227" width="198" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L4-erp" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;ERP / Business&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Applications&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Enterprise business processes&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1565C0;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="690" y="227" width="198" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L4-srv" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Corporate Business&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Servers&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;File, e-mail, web &amp;amp; database&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1565C0;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="904" y="227" width="198" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L4-bnet" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Business Network&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Corporate LAN / WLAN,&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;IT segmentation&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1565C0;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1118" y="227" width="198" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L35-jump" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Secure Jump Server&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;MFA · privileged session recording&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Approved · authorised · monitored&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#C96A00;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="355" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L35-cra" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Controlled Remote Access&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Infrastructure&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Broker · time-bound vendor access&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#C96A00;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="436" y="355" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L35-xchg" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Secure Data Exchange&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Components&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Brokered file &amp;amp; patch staging&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#C96A00;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="660" y="355" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L35-hrelay" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Data Transfer /&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Historian Relay&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Replicated historian data&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#C96A00;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="884" y="355" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L35-monrelay" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Monitoring Relay&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Security log &amp;amp; telemetry&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;collection (passive)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#C96A00;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1108" y="355" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L3-eng" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Engineering&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Workstations&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Change-managed, where appropriate&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="525" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L3-site" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Site Operations&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Systems&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Plant-level operations support&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="436" y="525" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L3-mom" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Manufacturing Operations&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Management&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Production scheduling &amp;amp; tracking&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="660" y="525" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L3-hist" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Industrial Historian&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Process data store;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;replicated via DMZ relay&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="884" y="525" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L3-otmon" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;OT Monitoring&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Passive network monitoring &amp;amp;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;asset visibility&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1108" y="525" width="208" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L2-opw" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Operator Workstations&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Role-based operator access to&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;supervisory applications&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#6A1B9A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="653" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L2-hmi" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;HMI Stations&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Operator interface to process&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;status and control functions&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#6A1B9A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="493" y="653" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L2-scada" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;SCADA Systems&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Supervisory control and data&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;acquisition servers&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#6A1B9A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="774" y="653" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L2-supmon" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Supervisory Monitoring&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Alarm, status &amp;amp; network visibility&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(passive, availability-safe)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#6A1B9A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1055" y="653" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L1-ics" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Industrial Control Systems&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;DCS, process and motion control&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(availability-critical)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#9C4A4A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="781" width="354" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L1-plc" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;PLCs / Controllers&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Real-time control logic execution&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(programmable logic controllers)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#9C4A4A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="587" y="781" width="354" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L1-ctl" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Control Components&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;I/O modules, drives, RTUs and relays&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(field-level control interfaces)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#9C4A4A;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="962" y="781" width="354" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L0-eq" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Industrial Equipment&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Furnaces, casters, mills, conveyors&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;(representative examples)&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#757575;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="212" y="899" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L0-sens" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Sensors&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Temperature, pressure, flow,&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;level, position &amp;amp; speed&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#757575;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="493" y="899" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L0-act" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Actuators&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Valves, motors, drives and&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;hydraulic / pneumatic actuators&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#757575;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="774" y="899" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cmp-L0-proc" value="&lt;span style=&quot;font-size:12px;color:#1B1B1B&quot;&gt;&lt;b&gt;Physical Manufacturing Processes&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Heating, melting, casting,&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;rolling and finishing&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#757575;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-comp">
+          <mxGeometry x="1055" y="899" width="261" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="gw" value="&lt;span style=&quot;font-size:13px;color:#5D2E00&quot;&gt;&lt;b&gt;OT SECURITY GATEWAY&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#5D2E00&quot;&gt;  —  conceptual DMZ-to-OT boundary function (not necessarily a single appliance)&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#5D2E00&quot;&gt;Deny-by-default · allow-listed conduits · protocol-aware inspection · authenticated, authorised and logged access&lt;/span&gt;" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFE0B2;strokeColor=#B85C00;strokeWidth=2.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="212" y="446" width="1104" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="bline-T1" value="" style="endArrow=none;startArrow=none;html=1;dashed=1;dashPattern=8 5;strokeColor=#37474F;strokeWidth=1.5;" edge="1" parent="ly-bound">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="198" y="189" as="sourcePoint"/>
+            <mxPoint x="1330" y="189" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bline-T2" value="" style="endArrow=none;startArrow=none;html=1;dashed=1;dashPattern=8 5;strokeColor=#37474F;strokeWidth=1.5;" edge="1" parent="ly-bound">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="198" y="317" as="sourcePoint"/>
+            <mxPoint x="1330" y="317" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bline-T4" value="" style="endArrow=none;startArrow=none;html=1;dashed=1;dashPattern=8 5;strokeColor=#37474F;strokeWidth=1.5;" edge="1" parent="ly-bound">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="198" y="615" as="sourcePoint"/>
+            <mxPoint x="1330" y="615" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bline-T5" value="" style="endArrow=none;startArrow=none;html=1;dashed=1;dashPattern=8 5;strokeColor=#37474F;strokeWidth=1.5;" edge="1" parent="ly-bound">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="198" y="743" as="sourcePoint"/>
+            <mxPoint x="1330" y="743" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="btag-T1" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;BOUNDARY 1&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;External connectivity&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;→ Corporate IT&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="168" width="170" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="btag-T2" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;BOUNDARY 2&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;Corporate IT →&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;Industrial DMZ&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="296" width="170" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="btag-T3" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;BOUNDARY 3 &amp;amp; 4&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;DMZ-to-OT boundary&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;OT Security Gateway&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;(conceptual function)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="438" width="170" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="btag-T4" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;BOUNDARY 5a&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;OT Operations →&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;Supervisory network&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="594" width="170" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="btag-T5" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;BOUNDARY 5b&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;Supervisory →&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;Basic control network&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="722" width="170" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="btag-T6" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;FIELD I/O INTERFACE&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;PLCs → Physical Process:&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;monitoring &amp;amp; control signals&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="24" y="844" width="170" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B1" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;B1 · Perimeter controls — edge firewall · MFA VPN / ZTNA · web &amp;amp; e-mail filtering&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="437" y="179" width="406" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B2a" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;B2 · IT-to-DMZ boundary firewalls · deny-by-default&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="388" y="307" width="265" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B2b" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;Allow-listed flows · inspected · logged&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="1050" y="307" width="201" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B5a" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;B5a · Supervisory network boundary — segmentation · allow-listed conduits&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="236" y="605" width="379" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B5b-l" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;Change-managed · availability &amp;amp; safety first&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="286" y="733" width="229" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="pill-B5b-r" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;B5b · Control network boundary — zone &amp;amp; conduit segmentation&lt;/span&gt;" style="rounded=1;arcSize=50;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-bound">
+          <mxGeometry x="967" y="733" width="326" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-remote" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#8B1A1A;strokeWidth=3;exitX=0.076923;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.096154;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L5-remote" target="cmp-L35-jump">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-ext" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.791139;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.666667;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L5-extconn" target="cmp-L4-bnet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-svc" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L5-svc" target="cmp-L5-extconn">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-biz" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.373737;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L4-erp" target="cmp-L35-xchg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-priv-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#8B1A1A;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.094203;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L35-jump" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-priv-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#8B1A1A;strokeWidth=3;exitX=0.094203;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="gw" target="cmp-L3-eng">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-xfer-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L35-xchg" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-xfer-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="gw" target="cmp-L3-mom">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-hist-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.702899;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L3-hist" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-hist-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.702899;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="gw" target="cmp-L35-hrelay">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-tele-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#546E7A;strokeWidth=2;dashed=1;dashPattern=6 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.905797;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L3-otmon" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-tele-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#546E7A;strokeWidth=2;dashed=1;dashPattern=6 4;exitX=0.905797;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="gw" target="cmp-L35-monrelay">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-orders" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.769231;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.176245;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L3-mom" target="cmp-L2-scada">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-procdata" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;exitX=0.712644;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.365385;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L2-scada" target="cmp-L3-hist">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-suptele" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#546E7A;strokeWidth=2;dashed=1;dashPattern=6 4;exitX=0.601533;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L2-supmon" target="cmp-L3-otmon">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-hmi-plc" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#1A237E;strokeWidth=2.25;exitX=0.563218;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.149718;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L2-hmi" target="cmp-L1-plc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-scada-plc" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#1A237E;strokeWidth=2.25;exitX=0.40613;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.827684;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L2-scada" target="cmp-L1-plc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-sens-plc" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#1A237E;strokeWidth=2.25;exitX=0.563218;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.149718;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L0-sens" target="cmp-L1-plc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="p-plc-act" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#1A237E;strokeWidth=2.25;exitX=0.827684;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.40613;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-path" source="cmp-L1-plc" target="cmp-L0-act">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-remote" value="&lt;span style=&quot;font-size:11px;color:#8B1A1A&quot;&gt;Authenticated remote access (MFA where supported)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="240" y="164" width="267" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-remote-2" value="&lt;span style=&quot;font-size:11px;color:#8B1A1A&quot;&gt;Approved · authenticated · monitored&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="240" y="328" width="190" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-ext" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Filtered &amp;amp; inspected external access&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="1057" y="164" width="185" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-biz" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Approved business data exchange&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="772" y="292" width="177" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-priv-1" value="&lt;span style=&quot;font-size:11px;color:#8B1A1A&quot;&gt;Authorised privileged access&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="324" y="425" width="148" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-priv-2" value="&lt;span style=&quot;font-size:11px;color:#8B1A1A&quot;&gt;Approved OT destination&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="324" y="493" width="129" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-xfer" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Controlled data transfer&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="772" y="425" width="123" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-hist" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Historian data replication&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="996" y="493" width="129" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-tele" value="&lt;span style=&quot;font-size:11px;color:#455A64&quot;&gt;Security telemetry (passive)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="1060" y="425" width="144" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-orders" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Production orders &amp;amp; parameters&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="648" y="590" width="164" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-procdata" value="&lt;span style=&quot;font-size:11px;color:#00695C&quot;&gt;Process data collection&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="968" y="626" width="121" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-suptele" value="&lt;span style=&quot;font-size:11px;color:#455A64&quot;&gt;Passive telemetry (TAP / SPAN)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="1040" y="590" width="164" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-sup" value="&lt;span style=&quot;font-size:11px;color:#1A237E&quot;&gt;Supervisory control communication&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="670" y="718" width="179" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-monsig" value="&lt;span style=&quot;font-size:11px;color:#1A237E&quot;&gt;Monitoring signals (measurements)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="648" y="859" width="180" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-ctlsig" value="&lt;span style=&quot;font-size:11px;color:#1A237E&quot;&gt;Control signals (commands)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="888" y="859" width="145" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lb-svc" value="&lt;span style=&quot;font-size:10.5px;color:#00695C&quot;&gt;Approved only&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-label">
+          <mxGeometry x="884" y="104" width="112" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-panel" value="" style="rounded=0;html=1;fillColor=#F7F7F7;strokeColor=#9E9E9E;strokeWidth=1.25;" vertex="1" parent="ly-proc">
+          <mxGeometry x="20" y="974" width="1614" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-title" value="&lt;span style=&quot;font-size:12px;color:#37474F&quot;&gt;&lt;b&gt;GENERIC STEEL MANUFACTURING PROCESS&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:11px;color:#455A64&quot;&gt;   —   educational model only; actual steel production routes vary (e.g. BF-BOF, DRI-EAF, scrap-EAF)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="32" y="978" width="1590" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-1" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Raw Material Handling&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Ore, coal, flux &amp;amp; scrap&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="34" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-2" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Iron Making&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Blast furnace or direct reduction&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="264" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-3" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Steel Making&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Converter or electric arc furnace&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="494" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-4" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Continuous Casting&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Slabs, blooms &amp;amp; billets&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="724" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-5" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Rolling &amp;amp; Finishing&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Hot / cold rolling, coating&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="954" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-6" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Quality Control&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Testing &amp;amp; inspection&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="1184" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-7" value="&lt;span style=&quot;font-size:12.5px;color:#1B1B1B&quot;&gt;&lt;b&gt;Warehouse &amp;amp; Dispatch&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;Storage &amp;amp; logistics&lt;/span&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#616161;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-proc">
+          <mxGeometry x="1414" y="1004" width="204" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-1" target="proc-2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-2" target="proc-3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-3" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-3" target="proc-4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-4" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-4" target="proc-5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-5" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-5" target="proc-6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="proc-arrow-6" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#37474F;strokeWidth=2.25;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="ly-proc" source="proc-6" target="proc-7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="disclaimer" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;DISCLAIMER   &lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;This diagram represents a conceptual educational reference architecture for a fictional steel manufacturing organisation. It does not represent an actual industrial facility, production network, or real organisation's infrastructure. Purdue levels are used as a reference architecture and are not a universal prescriptive design.&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;&lt;i&gt;Independent educational project — not affiliated with, endorsed by, or based on confidential information from any real manufacturing organisation. No real IP addresses, credentials, firewall rules or production configurations are represented.&lt;/i&gt;&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FAFAFA;strokeColor=#B0BEC5;strokeWidth=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacing=2;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="20" y="1080" width="1614" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-body" value="" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#B0BEC5;strokeWidth=1.25;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="88" width="288" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-head" value="&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEGEND — COMMUNICATION PATHWAYS&lt;/b&gt;&lt;/span&gt;" style="rounded=0;html=1;fillColor=#0B1F3A;strokeColor=#0B1F3A;align=left;verticalAlign=middle;spacingLeft=10;spacing=0;whiteSpace=nowrap;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="88" width="288" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-line-0" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#8B1A1A;strokeWidth=3;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="129" as="sourcePoint"/>
+            <mxPoint x="1404" y="129" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA-txt-0" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Administrative / privileged access&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="121" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-line-1" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#00796B;strokeWidth=2.25;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="151" as="sourcePoint"/>
+            <mxPoint x="1404" y="151" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA-txt-1" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Operational data exchange&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="143" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-line-2" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#546E7A;strokeWidth=2;dashed=1;dashPattern=6 4;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="173" as="sourcePoint"/>
+            <mxPoint x="1404" y="173" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA-txt-2" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Security monitoring / telemetry&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="165" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-line-3" value="" style="html=1;rounded=0;endArrow=block;endFill=1;endSize=6;startArrow=none;strokeColor=#1A237E;strokeWidth=2.25;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="195" as="sourcePoint"/>
+            <mxPoint x="1404" y="195" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA-txt-3" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Supervisory &amp;amp; process control signals&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="187" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-line-4" value="" style="endArrow=none;startArrow=none;html=1;dashed=1;dashPattern=8 5;strokeColor=#37474F;strokeWidth=1.5;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="217" as="sourcePoint"/>
+            <mxPoint x="1404" y="217" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lgA-txt-4" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Security boundary (deny-by-default)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="209" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-pill" value="" style="rounded=1;arcSize=50;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=1.25;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="231" width="46" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgA-txt-5" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;Boundary control function&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1414" y="231" width="212" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-body" value="" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#B0BEC5;strokeWidth=1.25;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="260" width="288" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-head" value="&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;LEGEND — NETWORK ZONES&lt;/b&gt;&lt;/span&gt;" style="rounded=0;html=1;fillColor=#0B1F3A;strokeColor=#0B1F3A;align=left;verticalAlign=middle;spacingLeft=10;spacing=0;whiteSpace=nowrap;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="260" width="288" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L5" value="" style="rounded=0;html=1;fillColor=#455A64;strokeColor=#455A64;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="289" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L5" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L5 External&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1378" y="288" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L4" value="" style="rounded=0;html=1;fillColor=#1565C0;strokeColor=#1565C0;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="311" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L4" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L4 Corporate IT&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1378" y="310" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L35" value="" style="rounded=0;html=1;fillColor=#B85C00;strokeColor=#B85C00;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="333" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L35" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L3.5 Industrial DMZ&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1378" y="332" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L3" value="" style="rounded=0;html=1;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="355" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L3" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L3 OT Operations&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1378" y="354" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L2" value="" style="rounded=0;html=1;fillColor=#6A1B9A;strokeColor=#6A1B9A;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1498" y="289" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L2" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L2 Supervisory&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1518" y="288" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L1" value="" style="rounded=0;html=1;fillColor=#9C4A4A;strokeColor=#9C4A4A;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1498" y="311" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L1" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L1 Basic Control&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1518" y="310" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-sw-L0" value="" style="rounded=0;html=1;fillColor=#616161;strokeColor=#616161;strokeWidth=1;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1498" y="333" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="lgB-txt-L0" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;L0 Physical Process&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1518" y="332" width="114" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-body" value="" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#B0BEC5;strokeWidth=1.25;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="388" width="288" height="172" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-head" value="&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;SECURITY BOUNDARIES&lt;/b&gt;&lt;/span&gt;" style="rounded=0;html=1;fillColor=#0B1F3A;strokeColor=#0B1F3A;align=left;verticalAlign=middle;spacingLeft=10;spacing=0;whiteSpace=nowrap;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="388" width="288" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-k-B1" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;B1&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1356" y="418" width="30" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-t-B1" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;External connectivity → Corporate IT&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1386" y="418" width="240" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-k-B2" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;B2&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1356" y="438" width="30" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-t-B2" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;Corporate IT → Industrial DMZ&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1386" y="438" width="240" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-k-B3" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;B3&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1356" y="459" width="30" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-t-B3" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;Industrial DMZ → OT Operations&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1386" y="459" width="240" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-k-B4" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;B4&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1356" y="480" width="30" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-t-B4" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;OT Security Gateway — conceptual boundary&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;function at the DMZ-to-OT interface;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;may be several devices or services&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1386" y="480" width="240" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-k-B5" value="&lt;span style=&quot;font-size:10.5px;color:#37474F&quot;&gt;&lt;b&gt;B5&lt;/b&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1356" y="527" width="30" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="bk-t-B5" value="&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;OT supervisory (L3→L2) and control (L2→L1)&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#263238&quot;&gt;network boundaries&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1386" y="527" width="240" height="27" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-body" value="" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#B0BEC5;strokeWidth=1.25;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="572" width="288" height="390" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-head" value="&lt;span style=&quot;font-size:11px;color:#FFFFFF&quot;&gt;&lt;b&gt;DESIGN &amp;amp; SECURITY PRINCIPLES&lt;/b&gt;&lt;/span&gt;" style="rounded=0;html=1;fillColor=#0B1F3A;strokeColor=#0B1F3A;align=left;verticalAlign=middle;spacingLeft=10;spacing=0;whiteSpace=nowrap;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1346" y="572" width="288" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-0" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Network segmentation&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="603" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-1" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Defence in depth&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="622" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-2" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Least privilege&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="641" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-3" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Controlled IT/OT communication&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="660" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-4" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Industrial DMZ between IT and OT&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="679" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-5" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Secure remote access&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="698" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-6" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  MFA where supported&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="717" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-7" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Privileged access control&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="736" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-8" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Monitoring and logging&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="755" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-9" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  OT availability and safety first&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="774" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-10" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Controlled data exchange&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="793" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-11" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Change management&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="812" width="266" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-12" value="&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;•  Passive monitoring where active scanning&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#263238&quot;&gt;    could affect OT availability&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1360" y="831" width="266" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="pr-sep" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#B0BEC5;strokeWidth=1;" edge="1" parent="ly-legend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1358" y="867" as="sourcePoint"/>
+            <mxPoint x="1622" y="867" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pr-note" value="&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;&lt;i&gt;Purdue levels are a reference model, not a&lt;/i&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;&lt;i&gt;universal prescriptive design. There is no direct&lt;/i&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;&lt;i&gt;Internet-to-OT path, and the Industrial DMZ is&lt;/i&gt;&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#455A64&quot;&gt;&lt;i&gt;not an unrestricted IT-to-OT transit zone.&lt;/i&gt;&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;spacing=0;fontFamily=Arial;" vertex="1" parent="ly-legend">
+          <mxGeometry x="1358" y="873" width="266" height="74" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
