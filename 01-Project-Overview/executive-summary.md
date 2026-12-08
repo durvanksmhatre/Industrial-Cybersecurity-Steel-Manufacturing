@@ -279,9 +279,9 @@ The final portfolio will provide documented designs, technical implementations, 
 
 ## 12. Document Review and Change History
 
-| Version | Date | Description | Author |
-|---|---|---|---|
-| 1.0 | 06 December 2026 | Initial document creation. | Durvank Shashank Mhatre |
+| Version | Description | Author |
+|---|---|---|
+| 1.0 | Initial document creation. | Durvank Shashank Mhatre |
 
 ---
 
