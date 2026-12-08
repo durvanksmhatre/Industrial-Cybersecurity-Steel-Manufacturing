@@ -176,7 +176,7 @@ The fictional organisation should:
 - `asset-classification-and-criticality.md`
 - `asset-dependency-matrix.md`
 - `asset-ownership-and-responsibility.md`
-- `industrial-network-architecture.drawio`
+- `industrial-it-ot-network-architecture.drawio`
 - `threat-and-vulnerability-assessment.md`
 - `industrial-cybersecurity-risk-register.md`
 - `risk-assessment-methodology.md`
@@ -225,7 +225,7 @@ The fictional organisation should consider:
 
 ### 7.4 Related Project Documents
 
-- `architecture-principles.md`
+- `architecture-design-principles.md`
 - `purdue-model-and-network-zones.md`
 - `network-communication-flows.md`
 - `remote-access-and-security-boundaries.md`
